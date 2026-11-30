@@ -1,4 +1,4 @@
-# Release Notes — Web-Scraper
+# Release Notes
 All notable changes to this project are documented in this file.
 
 ## [0.4.1] - 30/Nov/2026
